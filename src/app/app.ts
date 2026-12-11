@@ -53,6 +53,7 @@ export class App implements OnInit {
     private ordersService: OrdersService
   ) {
     (<any>globalThis).APP = this;
+    (<any>globalThis).ODATA = client;
     this.queries();
     //this.encode();
     //this.northwind();

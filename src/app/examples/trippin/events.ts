@@ -11,15 +11,15 @@ async function usingModelEventsForTrackingChanges(injector: Injector) {
   russell.events$.subscribe((e) => console.log(`[${e.type}]`, e.path, e.previous, '->', e.value));
 
   await firstValueFrom(russell.fetch());
-  console.log('Has Changed: ', russell.hasChanged());
+  console.log('Has Changed: ', russell.isModified());
 
   russell.FirstName = 'Rusty';
   russell.Gender = PersonGender.Female;
-  console.log('Has Changed: ', russell.hasChanged());
+  console.log('Has Changed: ', russell.isModified());
 
   // Discard local changes
   russell.reset();
-  console.log('After Reset: ', russell.FirstName, russell.Gender, russell.hasChanged());
+  console.log('After Reset: ', russell.FirstName, russell.Gender, russell.isModified());
 }
 
 async function usingModelValidationBeforeSaving(injector: Injector) {

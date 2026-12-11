@@ -5,7 +5,7 @@ import { providePrimeNG } from 'primeng/config';
 import Material from '@primeng/themes/material';
 
 import { routes } from './app.routes';
-import { ODataApiConfig, ODataIndexedDBCache, ODataInMemoryCache, provideODataClient } from 'angular-odata';
+import { ODataApiConfig, ODataIndexedDBCache, ODataInMemoryCache, ODataInStorageCache, provideODataClient } from 'angular-odata';
 import { TripPinConfig } from './trip-pin';
 import { NorthwindConfig } from './northwind';
 import { provideHttpClient } from '@angular/common/http';
@@ -67,7 +67,7 @@ export const appConfig: ApplicationConfig = {
               return: 'representation'
             }
           }
-        } as ODataApiConfig),
+        } as ODataApiConfig)
       ]
     })
   ]
