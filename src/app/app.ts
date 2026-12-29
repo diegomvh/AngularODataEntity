@@ -4,7 +4,7 @@ import { Airport, DefaultContainerService, Flight, Event as PlanEvent, PeopleSer
 import { NorthwindModule, OrdersService, ProductsService } from './northwind';
 import { filter, firstValueFrom, map, switchMap } from 'rxjs';
 import { TabsModule } from 'primeng/tabs';
-import { AirlinesComponent, AirportsComponent, PeopleComponent } from './components/trippin';
+import { AirlinesComponent, AirportsComponent, PeopleComponent, SignalsComponent } from './components/trippin';
 import { CategoriesComponent, EmployeesComponent, OrdersComponent, ProductsComponent } from './components/northwind';
 import { TableModule } from 'primeng/table';
 import trippinQueries from './examples/trippin/queries';
@@ -33,6 +33,7 @@ import northwindAggregations from './examples/northwind/aggregations';
     AirlinesComponent,
     AirportsComponent,
     PeopleComponent,
+    SignalsComponent,
     CategoriesComponent,
     ProductsComponent,
     OrdersComponent,
@@ -54,7 +55,7 @@ export class App implements OnInit {
   ) {
     (<any>globalThis).APP = this;
     (<any>globalThis).ODATA = client;
-    this.queries();
+    //this.queries();
     //this.encode();
     //this.northwind();
     //this.queries();
